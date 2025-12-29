@@ -1,0 +1,15 @@
+{
+    "name": "piotr/updatestatus",
+    "autoload": {
+        "psr-4": {
+            "Piotr\\Updatestatus\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Piotr Pietrzak",
+            "email": "piotrpietrzak145@gmail.com"
+        }
+    ],
+    "require": {}
+}
